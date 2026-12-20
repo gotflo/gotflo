@@ -11,7 +11,13 @@ Depuis cinq ans, je conçois des applications web et mobiles, et des modèles d'
 
 Pour me joindre ou en voir plus : [mon portfolio](https://gotflo.netlify.app), [mon profil LinkedIn](https://www.linkedin.com/in/gotflo/) ou [le formulaire de contact](https://gotflo.netlify.app/#contact).
 
-[Read this page in English](README.en.md)
+## In English
+
+**Web, mobile and applied artificial intelligence (AI) developer. Quebec, Canada.**
+
+For five years, I have been building web and mobile applications, and machine learning models that run inside real products. I completed my master's degree in computer science at UQAC (2024 to 2026), and I spent two years on [C-PILOT](https://www.criaq.aero/en/projects/?recherche=C-Pilot), a research project on pilot assistance. I am available for any type of contract.
+
+**[Read the full page in English](README.en.md)**, or write to me through [the contact form](https://gotflo.netlify.app/#contact).
 
 ## Ce que j'ai livré récemment
 
@@ -78,17 +84,17 @@ Pour me joindre ou en voir plus : [mon portfolio](https://gotflo.netlify.app), [
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=gotflo&amp;show_icons=true&amp;include_all_commits=true&amp;locale=fr&amp;custom_title=Mes+statistiques+GitHub&amp;card_width=450&amp;title_color=f1b552&amp;text_color=f5e4c9&amp;icon_color=b7c4aa&amp;ring_color=e0a545&amp;bg_color=2a190d&amp;hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=gotflo&amp;show_icons=true&amp;include_all_commits=true&amp;locale=fr&amp;custom_title=Mes+statistiques+GitHub&amp;card_width=450&amp;title_color=8f4f16&amp;text_color=3a2413&amp;icon_color=6f8264&amp;ring_color=d2913c&amp;bg_color=fbf3e4&amp;hide_border=true" alt="Étoiles, commits, demandes de fusion et contributions de gotflo" width="430">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=gotflo&amp;show_icons=true&amp;include_all_commits=true&amp;locale=fr&amp;custom_title=Mes+statistiques+GitHub&amp;card_width=450&amp;title_color=5cc8ff&amp;text_color=dbe8ff&amp;icon_color=1ec8fa&amp;ring_color=2f86ff&amp;bg_color=001a44&amp;hide_border=true">
+    <img src="https://github-readme-stats.vercel.app/api?username=gotflo&amp;show_icons=true&amp;include_all_commits=true&amp;locale=fr&amp;custom_title=Mes+statistiques+GitHub&amp;card_width=450&amp;title_color=0646c1&amp;text_color=0b1f45&amp;icon_color=0a7fc0&amp;ring_color=0e7fe6&amp;bg_color=eef5ff&amp;hide_border=true" alt="Étoiles, commits, demandes de fusion et contributions de gotflo" width="430">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gotflo&amp;layout=compact&amp;langs_count=8&amp;locale=fr&amp;custom_title=Mes+langages+les+plus+utilis%C3%A9s&amp;card_width=390&amp;title_color=f1b552&amp;text_color=f5e4c9&amp;icon_color=b7c4aa&amp;ring_color=e0a545&amp;bg_color=2a190d&amp;hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gotflo&amp;layout=compact&amp;langs_count=8&amp;locale=fr&amp;custom_title=Mes+langages+les+plus+utilis%C3%A9s&amp;card_width=390&amp;title_color=8f4f16&amp;text_color=3a2413&amp;icon_color=6f8264&amp;ring_color=d2913c&amp;bg_color=fbf3e4&amp;hide_border=true" alt="Langages les plus utilisés par gotflo" width="390">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gotflo&amp;layout=compact&amp;langs_count=8&amp;locale=fr&amp;custom_title=Mes+langages+les+plus+utilis%C3%A9s&amp;card_width=390&amp;title_color=5cc8ff&amp;text_color=dbe8ff&amp;icon_color=1ec8fa&amp;ring_color=2f86ff&amp;bg_color=001a44&amp;hide_border=true">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gotflo&amp;layout=compact&amp;langs_count=8&amp;locale=fr&amp;custom_title=Mes+langages+les+plus+utilis%C3%A9s&amp;card_width=390&amp;title_color=0646c1&amp;text_color=0b1f45&amp;icon_color=0a7fc0&amp;ring_color=0e7fe6&amp;bg_color=eef5ff&amp;hide_border=true" alt="Langages les plus utilisés par gotflo" width="390">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=gotflo&amp;locale=fr&amp;background=2a190d&amp;border=2a190d&amp;stroke=6b4a2c&amp;ring=e0a545&amp;fire=f1b552&amp;currStreakNum=fff3d6&amp;sideNums=fff3d6&amp;currStreakLabel=f1b552&amp;sideLabels=f5e4c9&amp;dates=c9b596&amp;hide_border=true">
-    <img src="https://streak-stats.demolab.com/?user=gotflo&amp;locale=fr&amp;background=fbf3e4&amp;border=fbf3e4&amp;stroke=e3cfae&amp;ring=d2913c&amp;fire=a65f1f&amp;currStreakNum=3a2413&amp;sideNums=3a2413&amp;currStreakLabel=8f4f16&amp;sideLabels=3a2413&amp;dates=6d5540&amp;hide_border=true" alt="Contributions totales et jours de suite avec une contribution">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=gotflo&amp;locale=fr&amp;background=001a44&amp;border=001a44&amp;stroke=123a7a&amp;ring=2f86ff&amp;fire=5cc8ff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;currStreakLabel=5cc8ff&amp;sideLabels=dbe8ff&amp;dates=9db8e3&amp;hide_border=true">
+    <img src="https://streak-stats.demolab.com/?user=gotflo&amp;locale=fr&amp;background=eef5ff&amp;border=eef5ff&amp;stroke=c4d8f5&amp;ring=0e7fe6&amp;fire=065eee&amp;currStreakNum=0b1f45&amp;sideNums=0b1f45&amp;currStreakLabel=0646c1&amp;sideLabels=0b1f45&amp;dates=44587c&amp;hide_border=true" alt="Contributions totales et jours de suite avec une contribution">
   </picture>
 </p>
