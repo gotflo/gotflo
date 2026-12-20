@@ -13,6 +13,12 @@ To reach me or see more: [my portfolio](https://gotflo.netlify.app), [my LinkedI
 
 [Lire cette page en français](README.md)
 
+## My introduction in 60 seconds
+
+My background and my projects in one minute. The video is in French.
+
+https://github.com/user-attachments/assets/e228cdaa-9884-45be-a353-9908cd3143da
+
 ## What I delivered recently
 
 **C-PILOT, research project, December 2024 to December 2026.** I worked for two years on [C-PILOT](https://www.criaq.aero/en/projects/?recherche=C-Pilot), "Pilot Assistance: Towards a Cognitive Cockpit". My part was the real-time assessment of pilots' cognitive state, using non-intrusive sensors. I built and delivered C-Pilot Collect, the platform that synchronizes five sensors. I also developed, then integrated, the two models that run in it in real time: heart rate variability (HRV) and mental workload.

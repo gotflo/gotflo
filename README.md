@@ -19,6 +19,12 @@ For five years, I have been building web and mobile applications, and machine le
 
 **[Read the full page in English](README.en.md)**, or write to me through [the contact form](https://gotflo.netlify.app/#contact).
 
+## Ma présentation en 60 secondes
+
+Mon parcours et mes projets, en une minute.
+
+https://github.com/user-attachments/assets/e228cdaa-9884-45be-a353-9908cd3143da
+
 ## Ce que j'ai livré récemment
 
 **C-PILOT, projet de recherche, de décembre 2024 à décembre 2026.** J'ai travaillé deux ans sur [C-PILOT](https://www.criaq.aero/projets/?recherche=C-Pilot), « Assistance au Pilote : Vers un Cockpit Cognitif ». Mon volet était l'évaluation en temps réel de l'état cognitif des pilotes, avec des capteurs non intrusifs. J'ai développé et livré C-Pilot Collect, la plateforme qui synchronise cinq capteurs. J'ai aussi développé, puis intégré, les deux modèles qui y fonctionnent en temps réel : la variabilité de la fréquence cardiaque (HRV) et la charge mentale.
