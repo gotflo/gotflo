@@ -23,7 +23,7 @@ For five years, I have been building web and mobile applications, and machine le
 
 Mon parcours et mes projets, en une minute.
 
-https://github.com/user-attachments/assets/e228cdaa-9884-45be-a353-9908cd3143da
+https://github.com/user-attachments/assets/50ca9ff7-5492-42e3-b555-69b89649dbd9
 
 ## Ce que j'ai livré récemment
 
